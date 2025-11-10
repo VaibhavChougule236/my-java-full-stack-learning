@@ -1,0 +1,18 @@
+# Build output
+target/
+build/
+out/
+
+# IDE and system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Sensitive Spring Boot configs
+**/application*.yml
+**/application*.properties
+**/secret*.yml
+**/secret*.properties
+**/.env
